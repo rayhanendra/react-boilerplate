@@ -1,5 +1,4 @@
 import { Metadata } from 'next';
-import ThemeRegistry from 'src/components/ThemeRegistry/ThemeRegistry';
 
 export const metadata: Metadata = {
   title: 'Home',
@@ -14,10 +13,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang='en'>
-      <body>
-        <ThemeRegistry>{children}</ThemeRegistry>
-      </body>
+    <html lang="en">
+      <body>{children}</body>
     </html>
   );
 }
