@@ -9,9 +9,9 @@ export default function HomePage() {
       sx={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }}
     >
       <div>
-        <Alert severity='info' sx={{ mt: 2, mb: 5 }}>
+        <Alert severity="info" sx={{ mt: 2, mb: 5 }}>
           <AlertTitle>Hello 👋</AlertTitle>
-          This app uses the Next.js App Router and Material UI v5.
+          This app uses the Next.js 15 App Router and Material UI v7.
         </Alert>
       </div>
     </Box>
